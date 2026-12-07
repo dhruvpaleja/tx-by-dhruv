@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Tokens from tx-inc.com (computed styles, 8 Dec 2026): black page, white type, greys #666 / #8d8d8d,
+   yellow #f4c002 for links and highlights, Gafata (with Helvetica Neue behind it) for everything. */
+@theme {
+  --color-ink: #000;
+  --color-coal: #111214;
+  --color-steel: #8d8d8d;
+  --color-fog: #d6d6d6;
+  --color-volt: #f4c002;
+  --font-sans: "Gafata", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+html { background: #000; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: #fff; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+@layer base { h1, h2, h3 { text-wrap: balance; } p { text-wrap: pretty; } }
+::selection { background: var(--color-volt); color: #000; }
+:focus-visible { outline: 2px solid var(--color-volt); outline-offset: 3px; }
+.hold { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
