@@ -83,7 +83,7 @@ function ShortCard({ s, playing, onPlay }) {
       <button onClick={toggle} className="group relative block w-full aspect-[9/16] overflow-hidden bg-coal" aria-label={`Play ${s.title}`}>
         <video ref={v} className="w-full h-full object-cover" src={`./videos/${s.id}.mp4`} poster={`./videos/${s.id}.jpg`} playsInline preload="metadata" />
         {!playing && (
-          <span className="absolute left-5 bottom-5 flex items-center gap-3 bg-volt text-black text-[17px] pl-4 pr-5 py-2.5">
+          <span className="absolute right-4 top-4 flex items-center gap-3 bg-volt text-black text-[17px] pl-4 pr-5 py-2.5">
             <svg viewBox="0 0 24 24" className="w-4 h-4 fill-black"><path d="M6 4v16l14-8z" /></svg> Play with sound
           </span>
         )}
